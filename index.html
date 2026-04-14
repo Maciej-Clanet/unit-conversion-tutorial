@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit Conversion Workshop</title>
+    <link rel="stylesheet" href="index.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Digital Storage Practice</p>
+        <h1>Learn Unit Conversions</h1>
+        <p class="hero-copy">
+          Practice converting bytes, kilobytes, megabytes, gigabytes, and
+          terabytes using both common systems:
+          <strong>decimal</strong> (base 1000) and <strong>binary</strong>
+          (base 1024).
+        </p>
+
+        <div class="hero-grid">
+          <article class="hero-card">
+            <h2>What students should remember</h2>
+            <p>
+              When you move to a <strong>larger</strong> unit, you divide. When
+              you move to a <strong>smaller</strong> unit, you multiply.
+            </p>
+          </article>
+
+          <article class="hero-card">
+            <h2>How answers are checked</h2>
+            <p>
+              Every question has its own input and check button. The website
+              accepts exact answers, decimal answers, binary answers, and
+              sensible rounded versions.
+            </p>
+          </article>
+        </div>
+      </header>
+
+      <main>
+        <section class="lesson-grid">
+          <article class="panel">
+            <p class="eyebrow">Step 1</p>
+            <h2>The Unit Ladder</h2>
+            <div class="ladder" aria-label="Unit ladder">
+              <span>Bytes</span>
+              <span>KB</span>
+              <span>MB</span>
+              <span>GB</span>
+              <span>TB</span>
+            </div>
+            <p>
+              Moving one step to the right means you are going to a bigger unit,
+              so you divide. Moving left means you multiply.
+            </p>
+          </article>
+
+          <article class="panel">
+            <p class="eyebrow">Step 2</p>
+            <h2>Two Systems You Will See</h2>
+            <div class="systems">
+              <section class="system-card system-card-decimal">
+                <h3>Decimal System</h3>
+                <p>
+                  Often used by storage companies and simple classroom tasks.
+                </p>
+                <ul>
+                  <li>1 KB = 1000 bytes</li>
+                  <li>1 MB = 1000 KB</li>
+                  <li>1 GB = 1000 MB</li>
+                </ul>
+              </section>
+
+              <section class="system-card system-card-binary">
+                <h3>Binary System</h3>
+                <p>
+                  Often used in computing because powers of 2 fit computers.
+                </p>
+                <ul>
+                  <li>1 KB = 1024 bytes</li>
+                  <li>1 MB = 1024 KB</li>
+                  <li>1 GB = 1024 MB</li>
+                </ul>
+              </section>
+            </div>
+            <p class="small-note">
+              Technically, the 1024-based units are called KiB, MiB, and GiB.
+              Many lessons and apps still write KB, MB, and GB, so this site
+              accepts both approaches.
+            </p>
+          </article>
+
+          <article class="panel worked-example">
+            <p class="eyebrow">Worked Example</p>
+            <h2>Convert 2,048 KB to MB</h2>
+            <div class="example-lines">
+              <p><strong>Decimal:</strong> 2048 / 1000 = 2.048 MB</p>
+              <p><strong>Binary:</strong> 2048 / 1024 = 2 MB</p>
+            </div>
+            <p>
+              Both answers are accepted here. Rounded answers like
+              <strong>2.05</strong> are also accepted when appropriate.
+            </p>
+          </article>
+        </section>
+
+        <section class="panel practice-section">
+          <div class="practice-header">
+            <div>
+              <p class="eyebrow">Practice Zone</p>
+              <h2>Check each answer before moving on</h2>
+            </div>
+
+            <div class="practice-tools">
+              <div id="progress-pill" class="progress-pill">
+                0 / 12 completed
+              </div>
+              <button id="reset-button" class="ghost-button" type="button">
+                Reset answers
+              </button>
+            </div>
+          </div>
+
+          <p class="practice-copy">
+            Enter the converted number only, or add the matching unit if you
+            want. Commas are fine. The checker accepts decimal answers, binary
+            answers, and rounded answers to 2 or 3 decimal places.
+          </p>
+
+          <div id="task-grid" class="task-grid"></div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
